@@ -1,0 +1,54 @@
+[[sources]]
+id = "hr"
+name = "Human Resources"
+dsn = "postgres://bhawanatrivedi@localhost:5432/humanresource_db?sslmode=disable"
+
+[[sources]]
+id = "sales"
+name = "Sales Data"
+dsn = "postgres://bhawanatrivedi@localhost:5432/sales_db?sslmode=disable"
+
+[[sources]]
+id = "marketing"
+dsn = "postgres://bhawanatrivedi@localhost:5432/marketing_db?sslmode=disable"
+
+[[sources]]
+id = "finance"
+dsn = "postgres://bhawanatrivedi@localhost:5432/finance_db?sslmode=disable"
+
+[[tools]]
+name = "execute_sql"
+source = "hr"
+readonly = false
+
+[[tools]]
+name = "search_objects"
+source = "hr"
+
+[[tools]]
+name = "execute_sql"
+source = "sales"
+readonly = false
+
+[[tools]]
+name = "search_objects"
+source = "sales"
+
+[[tools]]
+name = "execute_sql"
+source = "marketing"
+readonly = false
+
+[[tools]]
+name = "search_objects"
+source = "marketing"
+
+[[tools]]
+name = "execute_sql"
+source = "finance"
+readonly = false
+
+[[tools]]
+name = "search_objects"
+source = "finance"
+

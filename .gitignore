@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env
+
+# Environment variables
+.env.*
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Database
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# LangGraph checkpoints
+checkpoints/
+
+#dbmanager
+dbhub_manager.py
+
+.reload_trigger

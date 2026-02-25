@@ -1,0 +1,8 @@
+,
+    "dbhub_manager": {
+    "transport": "stdio",
+    "command": "/Users/bhawanatrivedi/Downloads/dbhub_project/.venv/bin/python",
+    "args": [
+        "/Users/bhawanatrivedi/Downloads/dbhub_project/dbhub_manager.py"
+    ],
+}

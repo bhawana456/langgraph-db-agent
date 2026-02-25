@@ -1,0 +1,23 @@
+# Python dependencies for DBHub Hot-Reload Wrapper
+
+# Core Framework
+fastapi==0.129.0
+pydantic==2.12.5
+
+# LangChain & AI
+langchain==1.2.10
+langchain-groq==1.1.2
+langchain-mcp-adapters==0.2.1
+langgraph==1.0.9
+langchain-core==1.2.14
+
+# MCP & Communication
+fastmcp==3.0.1
+mcp==1.26.0
+
+# Database & Config
+toml==0.10.2
+python-dotenv==1.2.1
+
+# File Watching
+watchdog==4.0.0
